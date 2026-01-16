@@ -1,2 +1,2 @@
 # Softuni_courses
-Cources from mu education at Softuni
+Cources from my education at Softuni
